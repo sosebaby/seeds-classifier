@@ -3,7 +3,7 @@
 An end-to-end machine learning pipeline: **data → EDA/visualization → Keras neural network → MLflow tracking → deployed web app**.
 The model classifies wheat kernels into three varieties (**Kama, Rosa, Canadian**) from seven geometric measurements.
 
-- **Live app:** `<ADD DEPLOYED URL HERE>`
+- **Live app:** `<(https://seeds-classifier-uqupgrrhpvksir5qjjry3e.streamlit.app)>`
 - **Dataset:** UCI Seeds dataset (199 samples, 7 numeric features, 3 balanced classes, no missing values)
 
 ## Pipeline
