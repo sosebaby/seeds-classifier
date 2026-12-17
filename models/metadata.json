@@ -1,0 +1,66 @@
+{
+  "features": [
+    "Area",
+    "Perimeter",
+    "Compactness",
+    "Kernel.Length",
+    "Kernel.Width",
+    "Asymmetry.Coeff",
+    "Kernel.Groove"
+  ],
+  "classes": {
+    "0": "Kama",
+    "1": "Rosa",
+    "2": "Canadian"
+  },
+  "test_accuracy": 0.85,
+  "test_macro_f1": 0.8479853479853481,
+  "cv_accuracy_mean": 0.975,
+  "cv_accuracy_std": 0.023385358667337132,
+  "config": {
+    "units": [
+      16
+    ],
+    "dropout": 0.1,
+    "lr": 0.001
+  },
+  "feature_ranges": {
+    "Area": [
+      10.59,
+      21.18
+    ],
+    "Perimeter": [
+      12.41,
+      17.25
+    ],
+    "Compactness": [
+      0.8081,
+      0.9183
+    ],
+    "Kernel.Length": [
+      4.899,
+      6.675
+    ],
+    "Kernel.Width": [
+      2.63,
+      4.033
+    ],
+    "Asymmetry.Coeff": [
+      0.7651,
+      8.315
+    ],
+    "Kernel.Groove": [
+      4.519,
+      6.55
+    ]
+  },
+  "feature_means": {
+    "Area": 14.918743718592964,
+    "Perimeter": 14.595829145728644,
+    "Compactness": 0.870810552763819,
+    "Kernel.Length": 5.643150753768845,
+    "Kernel.Width": 3.265532663316583,
+    "Asymmetry.Coeff": 3.6992170854271356,
+    "Kernel.Groove": 5.420653266331659
+  }
+}
